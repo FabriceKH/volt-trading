@@ -35,7 +35,7 @@ Volt solves **blind trust in trading bots** for **everyday traders**. For exampl
 **Safety:** demo accounts only, real money locked in the code, no secrets in the code (full git history scanned with gitleaks: clean).
 
 ## What we learned and next steps
-- **Who tried it, and what we changed:** Wolfgang, a prop-firm trader, used Volt every day. His log showed 18 disconnects in under two weeks, four of them lasting from 8 to 71 minutes. We also found that a bot's clock was one hour off. Now Volt reconnects automatically and reads the broker's clock itself (summer/winter time).
+- **Who tried it, and what we changed:** Wolfgang, My dad, used Volt every day. His log showed 18 disconnects in under two weeks, four of them lasting from 8 to 71 minutes. We also found that a bot's clock was one hour off. Now Volt reconnects automatically and reads the broker's clock itself (summer/winter time).
 - **What works:** Our bot **Volt Gold Mix** (three gold trend modules from Volt's own research) made about 680 USD/month on a 100k account in the backtest (Nov 2021 – Oct 2025, real ticks), with a profit factor of 1.45. We cross-checked it in the MetaTrader 5 tester: 94–96 % of the entries are the same (MT5 used ticks generated from 1-minute data, as the broker has no tick history for those years), max drawdown in MT5 5.1 %. We also checked the mix ourselves on **real FTMO ticks** in MetaTrader 5 (our test P67, Nov 2021 – Nov 2026): about 640 USD/month on 100k. Status: **preliminary**, demo only. Our bot runner already traded a MetaTrader 5 demo account by itself in a smoke test: 6 of 6 trades identical in MT5 and Volt, with stop loss and take profit on every trade. If the connection to the server's sign-in check is lost for 5 minutes, we now get a phone alert.
 - **What's still broken:** One strategy per bot and one bot per demo account, so only one Gold Mix module (C, night momentum) trades live for now. One market at a time. The Windows app is not code-signed yet. Gold Mix is still marked preliminary.
 - **Next steps:** Portfolio mode (several markets and bots with shared risk limits), three account types (normal, funded/prop-firm, amplified), a second gold bot, Spanish and German.
@@ -45,4 +45,4 @@ Volt solves **blind trust in trading bots** for **everyday traders**. For exampl
 
 **Demo on Demo Day:** We show the app on our laptop: backtest → the bot on the MT5 demo account (same trades in MT5 and Volt) → Impact Pool → Wi-Fi off, and Volt reconnects by itself. Gold is closed on Saturdays, so we show the week's real bot trades.
 
-**Source code:** Volt's source is in a private repository (it contains our server setup). We are happy to show it on request.
+**Source code:** Volt's source is in a private repository (it contains our server setup).
