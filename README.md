@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/volt-logo.png" alt="Volt" width="260"></p>
+
 # Volt Trading · Team 6 · Pro
 
 **Fabrice & Wolfgang**
