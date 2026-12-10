@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/volt-logo.png" alt="Volt" width="260"></p>
+
 # Volt Trading · Team 6 · Pro
 
 Test any trading strategy on real prices, your own code or one of our tested strategies. Then let it trade for you. A desktop app for Mac and Windows, for everyday traders who want to know if a strategy really works before they trust it.
